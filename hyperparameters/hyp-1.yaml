@@ -1,0 +1,19 @@
+# Hyperparameters
+# This will be used in Training Arguments
+# Note: Match your key with the available paramaters in Training Arguments
+
+num_train_epochs: 3
+
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 2
+gradient_accumulation_steps: 4
+
+learning_rate: 5e-5
+lr_scheduler_type: "cosine"
+warmup_ratio: 0.1
+weight_decay: 0.01
+
+eval_strategy: "steps"
+eval_steps: 1
+save_strategy: "steps"
+save_steps: 1
